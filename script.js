@@ -91,7 +91,7 @@ if(setAlm){
     let currentMinutes = String(currentNow.getMinutes()).padStart(2, "0");
     let currentTimeString =`${currentHours}:${currentMinutes}`;
     if(currentTimeString===setAlm){
-        alert("utho yr ");
+        alert("GET READY FOR YOUR WORK ");
         setAlm ="";
     }
 }
